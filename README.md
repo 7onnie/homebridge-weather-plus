@@ -1,19 +1,27 @@
-# homebridge-weather-plus
-[![npm](https://img.shields.io/npm/v/homebridge-weather-plus.svg?style=flat-square)](https://www.npmjs.com/package/homebridge-weather-plus)
-[![npm](https://img.shields.io/npm/dt/homebridge-weather-plus.svg?style=flat-square)](https://www.npmjs.com/package/homebridge-weather-plus)
-[![GitHub last commit](https://img.shields.io/github/last-commit/naofireblade/homebridge-weather-plus.svg?style=flat-square)](https://github.com/naofireblade/homebridge-weather-plus)
-[![Weather](https://img.shields.io/badge/weather-sunny-edd100.svg?style=flat-square)](https://github.com/naofireblade/homebridge-weather-plus)
+<h1 align="center">homebridge-weather-plus</h1>
+
+<p align="center">
+  A comprehensive weather plugin for Homebridge.
+</p>
+
+<!-- BADGES:START -->
+<p align="center">
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/7onnie/homebridge-weather-plus"></a>
+  <a href="https://buymeacoffee.com/7onnie"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black"></a>
+</p>
+<!-- BADGES:END -->
+
+> [!NOTE]
+> Fork of [naofireblade/homebridge-weather-plus](https://github.com/naofireblade/homebridge-weather-plus).
 
 This is a weather plugin for [homebridge](https://github.com/nfarina/homebridge) that features current observations, daily forecasts and history graphs for multiple locations and services. You can download it via [npm](https://www.npmjs.com/package/homebridge-weather-plus).  
 
 ![Screenshots](https://user-images.githubusercontent.com/12081369/69379083-feb05300-0caf-11ea-9a0d-cf8e1879d007.png)
 *Screenshots 2 and 3 are taken from the Elgato Eve app.*
 
-If you like this plugin and find it useful, I would be forever grateful for your support:
 
-<a href="https://www.buymeacoffee.com/naofireblade" target="_blank"><img width="140" src="https://bmc-cdn.nyc3.digitaloceanspaces.com/BMC-button-images/custom_images/orange_img.png" alt="Buy Me A Coffee"></a>
 
-Feel free to leave any feedback [here](https://github.com/naofireblade/homebridge-weather-plus/issues).
+Feel free to leave any feedback [here](https://github.com/7onnie/homebridge-weather-plus/issues).
 
 ## Features
 - Get [27 observation and forecast](#observations-and-forecasts) values for up to 7 days
